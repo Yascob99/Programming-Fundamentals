@@ -1,0 +1,5 @@
+name = input("Provide a name: ")
+adjective = input("Provide an adjective: ")
+verb = input("Provide a verb (past tense): ")
+place = input("Provide a place: ")
+print(f'{name} {verb} to {place} with a {adjective} grin.')
